@@ -1,0 +1,161 @@
+{
+  "engine_version": "0.1.1",
+  "public_entrypoint": "engine.analyze",
+  "response_fields": [
+    "status",
+    "result",
+    "assumptions",
+    "warnings",
+    "checks",
+    "formula_ids",
+    "trace_id",
+    "engine_version"
+  ],
+  "formula_function_count": 24,
+  "functions": [
+    {
+      "formula_id": "F001",
+      "formula_name": "可靠度与累积失效概率",
+      "engine_function": "basic_reliability",
+      "module": "engine.distributions"
+    },
+    {
+      "formula_id": "F002",
+      "formula_name": "失效概率密度",
+      "engine_function": "failure_density",
+      "module": "engine.distributions"
+    },
+    {
+      "formula_id": "F003",
+      "formula_name": "瞬时失效率",
+      "engine_function": "hazard_rate",
+      "module": "engine.distributions"
+    },
+    {
+      "formula_id": "F004",
+      "formula_name": "由失效率恢复可靠度",
+      "engine_function": "reliability_from_hazard",
+      "module": "engine.distributions"
+    },
+    {
+      "formula_id": "F005",
+      "formula_name": "平均失效前时间",
+      "engine_function": "mttf_from_reliability",
+      "module": "engine.distributions"
+    },
+    {
+      "formula_id": "F006",
+      "formula_name": "B 寿命与 B10",
+      "engine_function": "b_life",
+      "module": "engine.distributions"
+    },
+    {
+      "formula_id": "F007",
+      "formula_name": "指数分布",
+      "engine_function": "exponential_model",
+      "module": "engine.distributions"
+    },
+    {
+      "formula_id": "F008",
+      "formula_name": "指数分布寿命指标",
+      "engine_function": "exponential_life_measures",
+      "module": "engine.distributions"
+    },
+    {
+      "formula_id": "F009",
+      "formula_name": "Weibull 分布",
+      "engine_function": "weibull_model",
+      "module": "engine.distributions"
+    },
+    {
+      "formula_id": "F010",
+      "formula_name": "Weibull 均值、方差和众数",
+      "engine_function": "weibull_moments",
+      "module": "engine.distributions"
+    },
+    {
+      "formula_id": "F011",
+      "formula_name": "Weibull 设计寿命和特征寿命",
+      "engine_function": "weibull_life_at_reliability",
+      "module": "engine.distributions"
+    },
+    {
+      "formula_id": "F012",
+      "formula_name": "Weibull 形状参数解释",
+      "engine_function": "weibull_shape_diagnostic",
+      "module": "engine.distributions"
+    },
+    {
+      "formula_id": "F013",
+      "formula_name": "右删失 Weibull 似然",
+      "engine_function": "weibull_censored_mle",
+      "module": "engine.fitting"
+    },
+    {
+      "formula_id": "F014",
+      "formula_name": "完整数据经验可靠度",
+      "engine_function": "empirical_reliability_complete",
+      "module": "engine.fitting"
+    },
+    {
+      "formula_id": "F015",
+      "formula_name": "右删失乘积限估计",
+      "engine_function": "kaplan_meier",
+      "module": "engine.fitting"
+    },
+    {
+      "formula_id": "F016",
+      "formula_name": "独立串联系统",
+      "engine_function": "system_series",
+      "module": "engine.systems"
+    },
+    {
+      "formula_id": "F017",
+      "formula_name": "独立并联系统",
+      "engine_function": "system_parallel",
+      "module": "engine.systems"
+    },
+    {
+      "formula_id": "F018",
+      "formula_name": "k-out-of-n:G 系统",
+      "engine_function": "system_k_out_of_n",
+      "module": "engine.systems"
+    },
+    {
+      "formula_id": "F019",
+      "formula_name": "低级冗余",
+      "engine_function": "redundancy_low_level",
+      "module": "engine.systems"
+    },
+    {
+      "formula_id": "F020",
+      "formula_name": "高级冗余",
+      "engine_function": "redundancy_high_level",
+      "module": "engine.systems"
+    },
+    {
+      "formula_id": "F021",
+      "formula_name": "桥式 RBD 枢轴分解",
+      "engine_function": "system_bridge",
+      "module": "engine.systems"
+    },
+    {
+      "formula_id": "F022",
+      "formula_name": "最小割集/路集界",
+      "engine_function": "system_cut_path_bounds",
+      "module": "engine.systems"
+    },
+    {
+      "formula_id": "F023",
+      "formula_name": "独立失效模式合成",
+      "engine_function": "failure_modes",
+      "module": "engine.systems"
+    },
+    {
+      "formula_id": "F024",
+      "formula_name": "时间单位换算",
+      "engine_function": "convert_time_unit",
+      "module": "engine.units"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+[project]
+name = "relilab-engine"
+version = "0.1.1"
+description = "Deterministic reliability calculation engine for ReliLab AI"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.26,<3",
+  "scipy>=1.11,<2",
+]
+
+[tool.unittest]
+start-directory = "tests"
+

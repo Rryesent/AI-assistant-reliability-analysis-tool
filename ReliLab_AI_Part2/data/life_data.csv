@@ -1,0 +1,24 @@
+﻿dataset_id,unit_id,time,event,unit,data_origin,notes
+TOY_COMPLETE_5,TOY_COMPLETE_5-01,120,1,h,synthetic,failure
+TOY_COMPLETE_5,TOY_COMPLETE_5-02,180,1,h,synthetic,failure
+TOY_COMPLETE_5,TOY_COMPLETE_5-03,250,1,h,synthetic,failure
+TOY_COMPLETE_5,TOY_COMPLETE_5-04,310,1,h,synthetic,failure
+TOY_COMPLETE_5,TOY_COMPLETE_5-05,420,1,h,synthetic,failure
+TOY_CENSORED_8,TOY_CENSORED_8-01,80,1,h,synthetic,failure
+TOY_CENSORED_8,TOY_CENSORED_8-02,120,0,h,synthetic,right_censored; 项目模拟右删失
+TOY_CENSORED_8,TOY_CENSORED_8-03,160,1,h,synthetic,failure
+TOY_CENSORED_8,TOY_CENSORED_8-04,220,1,h,synthetic,failure
+TOY_CENSORED_8,TOY_CENSORED_8-05,300,0,h,synthetic,right_censored; 项目模拟右删失
+TOY_CENSORED_8,TOY_CENSORED_8-06,360,1,h,synthetic,failure
+TOY_CENSORED_8,TOY_CENSORED_8-07,450,0,h,synthetic,right_censored; 项目模拟右删失
+TOY_CENSORED_8,TOY_CENSORED_8-08,520,0,h,synthetic,right_censored; 项目模拟右删失
+COURSE_TURBINE_10,COURSE_TURBINE_10-01,150,1,h,course_example,failure
+COURSE_TURBINE_10,COURSE_TURBINE_10-02,340,0,h,course_example,right_censored; 课件示例；删失源于其他失效模式
+COURSE_TURBINE_10,COURSE_TURBINE_10-03,560,1,h,course_example,failure
+COURSE_TURBINE_10,COURSE_TURBINE_10-04,800,1,h,course_example,failure
+COURSE_TURBINE_10,COURSE_TURBINE_10-05,1130,0,h,course_example,right_censored; 课件示例；删失源于其他失效模式
+COURSE_TURBINE_10,COURSE_TURBINE_10-06,1720,1,h,course_example,failure
+COURSE_TURBINE_10,COURSE_TURBINE_10-07,2470,0,h,course_example,right_censored; 课件示例；删失源于其他失效模式
+COURSE_TURBINE_10,COURSE_TURBINE_10-08,4210,0,h,course_example,right_censored; 课件示例；删失源于其他失效模式
+COURSE_TURBINE_10,COURSE_TURBINE_10-09,5230,1,h,course_example,failure
+COURSE_TURBINE_10,COURSE_TURBINE_10-10,6890,1,h,course_example,failure

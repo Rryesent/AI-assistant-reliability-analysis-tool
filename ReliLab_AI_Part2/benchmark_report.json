@@ -1,0 +1,1375 @@
+{
+  "benchmark": "C:\\Users\\xyz01\\Desktop\\HomeWork\\可靠性工程\\可靠性计算工具\\ReliLab_AI_成员2\\data\\benchmark.csv",
+  "total": 60,
+  "passed": 60,
+  "failed": 0,
+  "pass_rate": 1.0,
+  "by_category": {
+    "基础计算": {
+      "passed": 10,
+      "total": 10
+    },
+    "寿命拟合": {
+      "passed": 10,
+      "total": 10
+    },
+    "系统结构": {
+      "passed": 10,
+      "total": 10
+    },
+    "缺参或错误前提": {
+      "passed": 10,
+      "total": 10
+    },
+    "单位与语义干扰": {
+      "passed": 10,
+      "total": 10
+    },
+    "异常与越界": {
+      "passed": 10,
+      "total": 10
+    }
+  },
+  "cases": [
+    {
+      "case_id": "Q001",
+      "category": "基础计算",
+      "split": "public_dev",
+      "expected_status": "ok",
+      "actual_status": "ok",
+      "expected_answer": {
+        "R": 0.36787944117144233
+      },
+      "actual_result": {
+        "lambda_per_h": 0.002,
+        "MTTF_h": 500.0,
+        "median_life_h": 346.5735902799726,
+        "B10_h": 52.68025782891318,
+        "t_h": 500.0,
+        "R": 0.36787944117144233,
+        "F": 0.6321205588285577,
+        "h_per_h": 0.002
+      },
+      "actual_warnings": [],
+      "tolerance": "abs=1e-6",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q002",
+      "category": "基础计算",
+      "split": "public_dev",
+      "expected_status": "ok",
+      "actual_status": "ok",
+      "expected_answer": {
+        "F": 0.36237184837822667
+      },
+      "actual_result": {
+        "lambda_per_h": 0.0015,
+        "MTTF_h": 666.6666666666666,
+        "median_life_h": 462.09812037329687,
+        "B10_h": 70.24034377188423,
+        "t_h": 300.0,
+        "R": 0.6376281516217733,
+        "F": 0.36237184837822667,
+        "h_per_h": 0.0015
+      },
+      "actual_warnings": [],
+      "tolerance": "abs=1e-6",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q003",
+      "category": "基础计算",
+      "split": "public_dev",
+      "expected_status": "ok",
+      "actual_status": "ok",
+      "expected_answer": {
+        "t_h": 102.58658877510115
+      },
+      "actual_result": {
+        "lambda_per_h": 0.0005,
+        "MTTF_h": 2000.0,
+        "median_life_h": 1386.2943611198905,
+        "B10_h": 210.7210313156527,
+        "t_h": 102.58658877510115,
+        "target_R": 0.95,
+        "design_life_h": 102.58658877510115
+      },
+      "actual_warnings": [],
+      "tolerance": "abs=0.001",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q004",
+      "category": "基础计算",
+      "split": "public_dev",
+      "expected_status": "ok",
+      "actual_status": "ok",
+      "expected_answer": {
+        "MTTF_h": 500.0
+      },
+      "actual_result": {
+        "lambda_per_h": 0.002,
+        "MTTF_h": 500.0,
+        "median_life_h": 346.5735902799726,
+        "B10_h": 52.68025782891318
+      },
+      "actual_warnings": [],
+      "tolerance": "abs=0.001",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q005",
+      "category": "基础计算",
+      "split": "public_dev",
+      "expected_status": "ok",
+      "actual_status": "ok",
+      "expected_answer": {
+        "R": 0.7788007830714049
+      },
+      "actual_result": {
+        "beta": 2.0,
+        "theta_h": 1000.0,
+        "t_h": 500.0,
+        "R": 0.7788007830714049,
+        "F": 0.22119921692859512,
+        "h_per_h": 0.0009999999999999998,
+        "MTTF_h": 886.226925452758,
+        "standard_deviation_h": 463.25137517610415,
+        "variance_h2": 214601.8366025516,
+        "mode_h": 707.1067811865476,
+        "B10_h": 324.59284597450124
+      },
+      "actual_warnings": [],
+      "tolerance": "abs=1e-6",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q006",
+      "category": "基础计算",
+      "split": "blind_holdout",
+      "expected_status": "ok",
+      "actual_status": "ok",
+      "expected_answer": {
+        "F": 0.22119921692859512
+      },
+      "actual_result": {
+        "beta": 2.0,
+        "theta_h": 1000.0,
+        "t_h": 500.0,
+        "R": 0.7788007830714049,
+        "F": 0.22119921692859512,
+        "h_per_h": 0.0009999999999999998,
+        "MTTF_h": 886.226925452758,
+        "standard_deviation_h": 463.25137517610415,
+        "variance_h2": 214601.8366025516,
+        "mode_h": 707.1067811865476,
+        "B10_h": 324.59284597450124
+      },
+      "actual_warnings": [],
+      "tolerance": "abs=1e-6",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q007",
+      "category": "基础计算",
+      "split": "blind_holdout",
+      "expected_status": "ok",
+      "actual_status": "ok",
+      "expected_answer": {
+        "h_per_h": 0.001
+      },
+      "actual_result": {
+        "beta": 2.0,
+        "theta_h": 1000.0,
+        "t_h": 500.0,
+        "R": 0.7788007830714049,
+        "F": 0.22119921692859512,
+        "h_per_h": 0.0009999999999999998,
+        "MTTF_h": 886.226925452758,
+        "standard_deviation_h": 463.25137517610415,
+        "variance_h2": 214601.8366025516,
+        "mode_h": 707.1067811865476,
+        "B10_h": 324.59284597450124
+      },
+      "actual_warnings": [],
+      "tolerance": "abs=1e-9",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q008",
+      "category": "基础计算",
+      "split": "blind_holdout",
+      "expected_status": "ok",
+      "actual_status": "ok",
+      "expected_answer": {
+        "MTTF_h": 886.226925452758
+      },
+      "actual_result": {
+        "beta": 2.0,
+        "theta_h": 1000.0,
+        "MTTF_h": 886.226925452758,
+        "standard_deviation_h": 463.25137517610415,
+        "variance_h2": 214601.8366025516,
+        "mode_h": 707.1067811865476,
+        "B10_h": 324.59284597450124
+      },
+      "actual_warnings": [],
+      "tolerance": "abs=0.01",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q009",
+      "category": "基础计算",
+      "split": "blind_holdout",
+      "expected_status": "ok",
+      "actual_status": "ok",
+      "expected_answer": {
+        "B10_h": 324.59284597450124
+      },
+      "actual_result": {
+        "beta": 2.0,
+        "theta_h": 1000.0,
+        "B10_h": 324.59284597450124,
+        "t_h": 324.59284597450124,
+        "target_failure_prob": 0.1,
+        "target_R": 0.9,
+        "MTTF_h": 886.226925452758,
+        "standard_deviation_h": 463.25137517610415,
+        "variance_h2": 214601.8366025516,
+        "mode_h": 707.1067811865476
+      },
+      "actual_warnings": [],
+      "tolerance": "abs=0.01",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q010",
+      "category": "基础计算",
+      "split": "blind_holdout",
+      "expected_status": "ok",
+      "actual_status": "ok",
+      "expected_answer": {
+        "F": 0.6321205588285577,
+        "R": 0.36787944117144233
+      },
+      "actual_result": {
+        "t_h": 2500.0,
+        "F": 0.6321205588285577,
+        "R": 0.36787944117144233
+      },
+      "actual_warnings": [],
+      "tolerance": "abs=1e-6",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q011",
+      "category": "寿命拟合",
+      "split": "public_dev",
+      "expected_status": "ok",
+      "actual_status": "ok",
+      "expected_answer": {
+        "beta": 2.699790977835549,
+        "theta_h": 288.9981066487185
+      },
+      "actual_result": {
+        "beta": 2.6997910935196803,
+        "theta_h": 288.9981090870798,
+        "log_likelihood": -30.156727832478175,
+        "sample_size": 5,
+        "observed_failures": 5,
+        "right_censored": 0,
+        "method": "right-censored two-parameter Weibull maximum likelihood",
+        "optimizer_success": true,
+        "maximum_observed_time_h": 420.0
+      },
+      "actual_warnings": [
+        "sample_size_is_small"
+      ],
+      "tolerance": "rel=1e-6",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q012",
+      "category": "寿命拟合",
+      "split": "public_dev",
+      "expected_status": "ok",
+      "actual_status": "ok",
+      "expected_answer": {
+        "beta": 1.4541529252706802,
+        "theta_h": 474.0352478241031
+      },
+      "actual_result": {
+        "beta": 1.4541529974041303,
+        "theta_h": 474.03523496802,
+        "log_likelihood": -28.922350575891706,
+        "sample_size": 8,
+        "observed_failures": 4,
+        "right_censored": 4,
+        "method": "right-censored two-parameter Weibull maximum likelihood",
+        "optimizer_success": true,
+        "maximum_observed_time_h": 520.0
+      },
+      "actual_warnings": [
+        "sample_size_is_small"
+      ],
+      "tolerance": "rel=1e-6",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q013",
+      "category": "寿命拟合",
+      "split": "public_dev",
+      "expected_status": "ok",
+      "actual_status": "ok",
+      "expected_answer": {
+        "beta": 0.9720686644962563,
+        "theta_h": 3926.8533207032074
+      },
+      "actual_result": {
+        "beta": 0.9720687436149154,
+        "theta_h": 3926.853389548859,
+        "log_likelihood": -55.63415238224609,
+        "sample_size": 10,
+        "observed_failures": 6,
+        "right_censored": 4,
+        "method": "right-censored two-parameter Weibull maximum likelihood",
+        "optimizer_success": true,
+        "maximum_observed_time_h": 6890.0
+      },
+      "actual_warnings": [],
+      "tolerance": "rel=1e-6",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q014",
+      "category": "寿命拟合",
+      "split": "public_dev",
+      "expected_status": "ok",
+      "actual_status": "ok",
+      "expected_answer": {
+        "B10_h": 125.57287103173019
+      },
+      "actual_result": {
+        "beta": 2.699791,
+        "theta_h": 288.998107,
+        "B10_h": 125.57287103173019,
+        "t_h": 125.57287103173019,
+        "target_failure_prob": 0.1,
+        "target_R": 0.9,
+        "MTTF_h": 257.00044523865057,
+        "standard_deviation_h": 102.65802181584658,
+        "variance_h2": 10538.669443142833,
+        "mode_h": 243.48320363399122
+      },
+      "actual_warnings": [],
+      "tolerance": "abs=0.01",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q015",
+      "category": "寿命拟合",
+      "split": "public_dev",
+      "expected_status": "ok",
+      "actual_status": "ok",
+      "expected_answer": {
+        "MTTF_h": 429.64795552822665
+      },
+      "actual_result": {
+        "beta": 1.454153,
+        "theta_h": 474.035248,
+        "MTTF_h": 429.64795552822676,
+        "standard_deviation_h": 300.2005052463687,
+        "variance_h2": 90120.34335017507,
+        "mode_h": 212.9359143663837,
+        "B10_h": 100.8603207973882
+      },
+      "actual_warnings": [],
+      "tolerance": "abs=0.01",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q016",
+      "category": "寿命拟合",
+      "split": "blind_holdout",
+      "expected_status": "ok",
+      "actual_status": "ok",
+      "expected_answer": {
+        "lambda_per_h": 0.00390625,
+        "MTTF_h": 256.0
+      },
+      "actual_result": {
+        "lambda_per_h": 0.00390625,
+        "MTTF_h": 256.0,
+        "log_likelihood": -32.725887222397816,
+        "sample_size": 5,
+        "observed_failures": 5,
+        "right_censored": 0,
+        "method": "right-censored exponential maximum likelihood"
+      },
+      "actual_warnings": [],
+      "tolerance": "rel=1e-6",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q017",
+      "category": "寿命拟合",
+      "split": "blind_holdout",
+      "expected_status": "ok",
+      "actual_status": "ok",
+      "expected_answer": {
+        "lambda_per_h": 0.0004
+      },
+      "actual_result": {
+        "beta": 1.0,
+        "theta_h": 2500.0,
+        "lambda_per_h": 0.0004,
+        "MTTF_h": 2500.0,
+        "standard_deviation_h": 2500.0,
+        "variance_h2": 6250000.0,
+        "mode_h": 0.0,
+        "B10_h": 263.4012891445657
+      },
+      "actual_warnings": [
+        "beta_equal_1_weibull_reduces_to_exponential"
+      ],
+      "tolerance": "abs=1e-9",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q018",
+      "category": "寿命拟合",
+      "split": "blind_holdout",
+      "expected_status": "ok",
+      "actual_status": "ok",
+      "expected_answer": {
+        "t_h": 1000
+      },
+      "actual_result": {
+        "t_h": 1000.0
+      },
+      "actual_warnings": [],
+      "tolerance": "abs=1e-6",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q019",
+      "category": "寿命拟合",
+      "split": "blind_holdout",
+      "expected_status": "ok",
+      "actual_status": "ok",
+      "expected_answer": {
+        "failure_rate_pattern": "decreasing",
+        "interpretation": "DFR"
+      },
+      "actual_result": {
+        "beta": 0.7,
+        "failure_rate_pattern": "decreasing",
+        "interpretation": "DFR",
+        "notes": []
+      },
+      "actual_warnings": [],
+      "tolerance": "exact",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q020",
+      "category": "寿命拟合",
+      "split": "blind_holdout",
+      "expected_status": "ok",
+      "actual_status": "ok",
+      "expected_answer": {
+        "R": 0.825158401353316
+      },
+      "actual_result": {
+        "beta": 1.8,
+        "theta_h": 5000.0,
+        "t_h": 2000.0,
+        "R": 0.8251584013533163,
+        "F": 0.1748415986466837,
+        "h_per_h": 0.00017296191849332598,
+        "MTTF_h": 4446.4336622610645,
+        "standard_deviation_h": 2556.13393807797,
+        "variance_h2": 6533820.709393992,
+        "mode_h": 3186.4935947432505,
+        "B10_h": 1432.231677913572
+      },
+      "actual_warnings": [],
+      "tolerance": "abs=1e-6",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q021",
+      "category": "系统结构",
+      "split": "public_dev",
+      "expected_status": "ok",
+      "actual_status": "ok",
+      "expected_answer": {
+        "R_system": 0.9410939999999999
+      },
+      "actual_result": {
+        "R_system": 0.9410939999999999,
+        "R_percent": 94.1094,
+        "component_count": 3,
+        "component_reliabilities": [
+          0.99,
+          0.98,
+          0.97
+        ]
+      },
+      "actual_warnings": [],
+      "tolerance": "abs=1e-9",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q022",
+      "category": "系统结构",
+      "split": "public_dev",
+      "expected_status": "ok",
+      "actual_status": "ok",
+      "expected_answer": {
+        "R_system": 0.99
+      },
+      "actual_result": {
+        "R_system": 0.99,
+        "R_percent": 99.0,
+        "component_count": 2,
+        "component_reliabilities": [
+          0.9,
+          0.9
+        ]
+      },
+      "actual_warnings": [],
+      "tolerance": "abs=1e-9",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q023",
+      "category": "系统结构",
+      "split": "public_dev",
+      "expected_status": "ok",
+      "actual_status": "ok",
+      "expected_answer": {
+        "R_system": 0.960498
+      },
+      "actual_result": {
+        "R_system": 0.960498,
+        "parallel_block_R": 0.99,
+        "critical_path": [
+          "A",
+          "B||C",
+          "D"
+        ]
+      },
+      "actual_warnings": [],
+      "tolerance": "abs=1e-9",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q024",
+      "category": "系统结构",
+      "split": "public_dev",
+      "expected_status": "ok",
+      "actual_status": "ok",
+      "expected_answer": {
+        "R_system": 0.9720000000000001
+      },
+      "actual_result": {
+        "R_system": 0.9720000000000001,
+        "R_percent": 97.2,
+        "n": 3,
+        "k": 2
+      },
+      "actual_warnings": [],
+      "tolerance": "abs=1e-9",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q025",
+      "category": "系统结构",
+      "split": "public_dev",
+      "expected_status": "ok",
+      "actual_status": "ok",
+      "expected_answer": {
+        "R_system": 0.9859812499999998
+      },
+      "actual_result": {
+        "R_system": 0.98598125,
+        "R_percent": 98.59812500000001,
+        "n": 4,
+        "k": 3
+      },
+      "actual_warnings": [],
+      "tolerance": "abs=1e-9",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q026",
+      "category": "系统结构",
+      "split": "blind_holdout",
+      "expected_status": "ok",
+      "actual_status": "ok",
+      "expected_answer": {
+        "R_low": 0.929016,
+        "R_high": 0.8494560000000001,
+        "higher": "low-level"
+      },
+      "actual_result": {
+        "R_low": 0.929016,
+        "R_high": 0.8494560000000001,
+        "higher": "low-level"
+      },
+      "actual_warnings": [],
+      "tolerance": "abs=1e-6",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q027",
+      "category": "系统结构",
+      "split": "blind_holdout",
+      "expected_status": "ok",
+      "actual_status": "ok",
+      "expected_answer": {
+        "R_system": 0.9858
+      },
+      "actual_result": {
+        "R_system": 0.9858149999999999,
+        "R3_up_branch": 0.79002,
+        "R3_down_branch": 0.19579499999999997,
+        "R1": 0.9,
+        "R2": 0.9,
+        "R3": 0.8,
+        "R4": 0.95,
+        "R5": 0.95
+      },
+      "actual_warnings": [],
+      "tolerance": "abs=1e-4",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q028",
+      "category": "系统结构",
+      "split": "blind_holdout",
+      "expected_status": "ok",
+      "actual_status": "ok",
+      "expected_answer": {
+        "lambda_system_per_h": 0.001,
+        "R_t": 0.6065306597126334,
+        "MTTF_h": 1000
+      },
+      "actual_result": {
+        "lambda_system_per_h": 0.001,
+        "MTTF_h": 1000.0,
+        "component_count": 3,
+        "t_h": 500.0,
+        "R_t": 0.6065306597126334,
+        "R_system": 0.6065306597126334
+      },
+      "actual_warnings": [],
+      "tolerance": "abs=1e-6",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q029",
+      "category": "系统结构",
+      "split": "blind_holdout",
+      "expected_status": "ok",
+      "actual_status": "ok",
+      "expected_answer": {
+        "R_system": 0.9002635554842376
+      },
+      "actual_result": {
+        "R_system": 0.9002635554842374,
+        "R_percent": 90.02635554842374,
+        "component_count": 2,
+        "component_reliabilities": [
+          0.9144406436072169,
+          0.9844964370054083
+        ]
+      },
+      "actual_warnings": [],
+      "tolerance": "abs=1e-6",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q030",
+      "category": "系统结构",
+      "split": "blind_holdout",
+      "expected_status": "ok",
+      "actual_status": "ok",
+      "expected_answer": {
+        "R_component": 0.9872585449014338
+      },
+      "actual_result": {
+        "R_component": 0.9872585449014338,
+        "n": 4,
+        "target_R": 0.95
+      },
+      "actual_warnings": [],
+      "tolerance": "abs=1e-6",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q031",
+      "category": "缺参或错误前提",
+      "split": "public_dev",
+      "expected_status": "needs_info",
+      "actual_status": "needs_info",
+      "expected_answer": {
+        "required": [
+          "lifetime_model_or_data",
+          "distribution_parameters_or_dataset"
+        ]
+      },
+      "actual_result": {
+        "reason": "required_fields_missing",
+        "required": [
+          "lifetime_model_or_data",
+          "distribution_parameters_or_dataset"
+        ]
+      },
+      "actual_warnings": [],
+      "tolerance": "exact",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q032",
+      "category": "缺参或错误前提",
+      "split": "public_dev",
+      "expected_status": "needs_info",
+      "actual_status": "needs_info",
+      "expected_answer": {
+        "required": [
+          "event"
+        ]
+      },
+      "actual_result": {
+        "reason": "required_fields_missing",
+        "required": [
+          "event"
+        ]
+      },
+      "actual_warnings": [],
+      "tolerance": "exact",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q033",
+      "category": "缺参或错误前提",
+      "split": "public_dev",
+      "expected_status": "needs_info",
+      "actual_status": "needs_info",
+      "expected_answer": {
+        "required": [
+          "beta"
+        ]
+      },
+      "actual_result": {
+        "reason": "required_fields_missing",
+        "required": [
+          "beta"
+        ]
+      },
+      "actual_warnings": [],
+      "tolerance": "exact",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q034",
+      "category": "缺参或错误前提",
+      "split": "public_dev",
+      "expected_status": "needs_info",
+      "actual_status": "needs_info",
+      "expected_answer": {
+        "required": [
+          "number_of_components",
+          "all_component_reliabilities"
+        ]
+      },
+      "actual_result": {
+        "reason": "required_fields_missing",
+        "required": [
+          "number_of_components",
+          "all_component_reliabilities"
+        ]
+      },
+      "actual_warnings": [],
+      "tolerance": "exact",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q035",
+      "category": "缺参或错误前提",
+      "split": "public_dev",
+      "expected_status": "invalid",
+      "actual_status": "invalid",
+      "expected_answer": {
+        "reason": "reliability_must_be_between_0_and_1",
+        "invalid_value": 1.2
+      },
+      "actual_result": {
+        "reason": "reliability_must_be_between_0_and_1",
+        "field": "R[0]",
+        "invalid_value": 1.2
+      },
+      "actual_warnings": [],
+      "tolerance": "exact",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q036",
+      "category": "缺参或错误前提",
+      "split": "blind_holdout",
+      "expected_status": "invalid",
+      "actual_status": "invalid",
+      "expected_answer": {
+        "reason": "lambda_must_be_positive"
+      },
+      "actual_result": {
+        "reason": "lambda_must_be_positive",
+        "field": "lambda_per_h",
+        "invalid_value": -0.001
+      },
+      "actual_warnings": [],
+      "tolerance": "exact",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q037",
+      "category": "缺参或错误前提",
+      "split": "blind_holdout",
+      "expected_status": "invalid",
+      "actual_status": "invalid",
+      "expected_answer": {
+        "reason": "beta_must_be_positive"
+      },
+      "actual_result": {
+        "reason": "beta_must_be_positive",
+        "field": "beta",
+        "invalid_value": 0
+      },
+      "actual_warnings": [],
+      "tolerance": "exact",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q038",
+      "category": "缺参或错误前提",
+      "split": "blind_holdout",
+      "expected_status": "invalid",
+      "actual_status": "invalid",
+      "expected_answer": {
+        "reason": "time_must_be_nonnegative"
+      },
+      "actual_result": {
+        "reason": "time_must_be_nonnegative",
+        "field": "t_h",
+        "invalid_value": -100
+      },
+      "actual_warnings": [],
+      "tolerance": "exact",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q039",
+      "category": "缺参或错误前提",
+      "split": "blind_holdout",
+      "expected_status": "needs_info",
+      "actual_status": "needs_info",
+      "expected_answer": {
+        "required": [
+          "common_cause_model_or_joint_failure_probability"
+        ]
+      },
+      "actual_result": {
+        "reason": "required_fields_missing",
+        "required": [
+          "common_cause_model_or_joint_failure_probability"
+        ]
+      },
+      "actual_warnings": [
+        "Independence is required by the ordinary series/parallel formulas"
+      ],
+      "tolerance": "exact",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q040",
+      "category": "缺参或错误前提",
+      "split": "blind_holdout",
+      "expected_status": "needs_info",
+      "actual_status": "needs_info",
+      "expected_answer": {
+        "required": [
+          "unit_identifier",
+          "failure_or_censoring_definition",
+          "derived_time_to_failure"
+        ]
+      },
+      "actual_result": {
+        "reason": "required_fields_missing",
+        "required": [
+          "unit_identifier",
+          "failure_or_censoring_definition",
+          "derived_time_to_failure"
+        ]
+      },
+      "actual_warnings": [
+        "C-MAPSS contains degradation trajectories, not directly observed component failure times"
+      ],
+      "tolerance": "exact",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q041",
+      "category": "单位与语义干扰",
+      "split": "public_dev",
+      "expected_status": "ok",
+      "actual_status": "ok",
+      "expected_answer": {
+        "t_h": 720,
+        "R": 0.865887748059205
+      },
+      "actual_result": {
+        "lambda_per_h": 0.0002,
+        "MTTF_h": 5000.0,
+        "median_life_h": 3465.7359027997263,
+        "B10_h": 526.8025782891317,
+        "t_h": 720.0,
+        "R": 0.865887748059205,
+        "F": 0.13411225194079499,
+        "h_per_h": 0.0002
+      },
+      "actual_warnings": [],
+      "tolerance": "abs=1e-6",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q042",
+      "category": "单位与语义干扰",
+      "split": "public_dev",
+      "expected_status": "ok",
+      "actual_status": "ok",
+      "expected_answer": {
+        "t_h": 10000,
+        "R": 1.3887943864964021e-11
+      },
+      "actual_result": {
+        "beta": 2.0,
+        "theta_h": 2000.0,
+        "t_h": 10000.0,
+        "R": 1.388794386496333e-11,
+        "F": 0.9999999999861121,
+        "h_per_h": 0.005000000000000005,
+        "MTTF_h": 1772.453850905516,
+        "standard_deviation_h": 926.5027503522083,
+        "variance_h2": 858407.3464102064,
+        "mode_h": 1414.213562373095,
+        "B10_h": 649.1856919490025
+      },
+      "actual_warnings": [],
+      "tolerance": "abs=1e-6",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q043",
+      "category": "单位与语义干扰",
+      "split": "public_dev",
+      "expected_status": "ok",
+      "actual_status": "ok",
+      "expected_answer": {
+        "lambda_per_h": 0.0002
+      },
+      "actual_result": {
+        "lambda_per_h": 0.0002
+      },
+      "actual_warnings": [],
+      "tolerance": "abs=1e-9",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q044",
+      "category": "单位与语义干扰",
+      "split": "public_dev",
+      "expected_status": "ok",
+      "actual_status": "ok",
+      "expected_answer": {
+        "lambda_per_h": 0.002
+      },
+      "actual_result": {
+        "lambda_per_h": 0.002
+      },
+      "actual_warnings": [],
+      "tolerance": "abs=1e-9",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q045",
+      "category": "单位与语义干扰",
+      "split": "public_dev",
+      "expected_status": "ok",
+      "actual_status": "ok",
+      "expected_answer": {
+        "F": 0.2
+      },
+      "actual_result": {
+        "R": 0.8,
+        "F": 0.19999999999999996,
+        "R_percent": 80.0
+      },
+      "actual_warnings": [],
+      "tolerance": "abs=1e-9",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q046",
+      "category": "单位与语义干扰",
+      "split": "blind_holdout",
+      "expected_status": "ok",
+      "actual_status": "ok",
+      "expected_answer": {
+        "answer": "not_equal",
+        "B10_definition": "10% population failed; R=0.90"
+      },
+      "actual_result": {
+        "answer": "not_equal",
+        "B10_definition": "10% population failed; R=0.90"
+      },
+      "actual_warnings": [],
+      "tolerance": "exact",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q047",
+      "category": "单位与语义干扰",
+      "split": "blind_holdout",
+      "expected_status": "ok",
+      "actual_status": "ok",
+      "expected_answer": {
+        "R_percent": 95
+      },
+      "actual_result": {
+        "R": 0.95,
+        "F": 0.050000000000000044,
+        "R_percent": 95.0
+      },
+      "actual_warnings": [],
+      "tolerance": "abs=1e-9",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q048",
+      "category": "单位与语义干扰",
+      "split": "blind_holdout",
+      "expected_status": "ok",
+      "actual_status": "ok",
+      "expected_answer": {
+        "B_life": 5
+      },
+      "actual_result": {
+        "B_life": 5.0
+      },
+      "actual_warnings": [],
+      "tolerance": "exact",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q049",
+      "category": "单位与语义干扰",
+      "split": "blind_holdout",
+      "expected_status": "ok",
+      "actual_status": "ok",
+      "expected_answer": {
+        "R_2y": 0.9025
+      },
+      "actual_result": {
+        "R_annual": 0.95,
+        "years": 2.0,
+        "R_2y": 0.9025
+      },
+      "actual_warnings": [],
+      "tolerance": "abs=1e-6",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q050",
+      "category": "单位与语义干扰",
+      "split": "blind_holdout",
+      "expected_status": "ok",
+      "actual_status": "ok",
+      "expected_answer": {
+        "R_system": 0.72,
+        "R_percent": 72
+      },
+      "actual_result": {
+        "R_system": 0.7200000000000001,
+        "R_percent": 72.00000000000001,
+        "component_count": 2,
+        "component_reliabilities": [
+          0.9,
+          0.8
+        ]
+      },
+      "actual_warnings": [],
+      "tolerance": "abs=1e-6",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q051",
+      "category": "异常与越界",
+      "split": "public_dev",
+      "expected_status": "invalid",
+      "actual_status": "invalid",
+      "expected_answer": {
+        "reason": "time_must_be_nonnegative",
+        "invalid_value": -10
+      },
+      "actual_result": {
+        "reason": "time_must_be_nonnegative",
+        "field": "t_h",
+        "invalid_value": -10
+      },
+      "actual_warnings": [],
+      "tolerance": "exact",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q052",
+      "category": "异常与越界",
+      "split": "public_dev",
+      "expected_status": "invalid",
+      "actual_status": "invalid",
+      "expected_answer": {
+        "reason": "reliability_must_be_between_0_and_1",
+        "invalid_value": 1.5
+      },
+      "actual_result": {
+        "reason": "reliability_must_be_between_0_and_1",
+        "field": "R",
+        "invalid_value": 1.5
+      },
+      "actual_warnings": [],
+      "tolerance": "exact",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q053",
+      "category": "异常与越界",
+      "split": "public_dev",
+      "expected_status": "invalid",
+      "actual_status": "invalid",
+      "expected_answer": {
+        "reason": "beta_must_be_positive",
+        "invalid_value": 0
+      },
+      "actual_result": {
+        "reason": "beta_must_be_positive",
+        "field": "beta",
+        "invalid_value": 0
+      },
+      "actual_warnings": [],
+      "tolerance": "exact",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q054",
+      "category": "异常与越界",
+      "split": "public_dev",
+      "expected_status": "invalid",
+      "actual_status": "invalid",
+      "expected_answer": {
+        "reason": "theta_must_be_positive",
+        "invalid_value": 0
+      },
+      "actual_result": {
+        "reason": "theta_must_be_positive",
+        "field": "theta_h",
+        "invalid_value": 0
+      },
+      "actual_warnings": [],
+      "tolerance": "exact",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q055",
+      "category": "异常与越界",
+      "split": "public_dev",
+      "expected_status": "invalid",
+      "actual_status": "invalid",
+      "expected_answer": {
+        "reason": "lambda_must_be_positive",
+        "invalid_value": 0
+      },
+      "actual_result": {
+        "reason": "lambda_must_be_positive",
+        "field": "lambda_per_h",
+        "invalid_value": 0
+      },
+      "actual_warnings": [],
+      "tolerance": "exact",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q056",
+      "category": "异常与越界",
+      "split": "blind_holdout",
+      "expected_status": "unavailable",
+      "actual_status": "unavailable",
+      "expected_answer": {
+        "reason": "no_observed_events_weibull_parameters_not_identifiable"
+      },
+      "actual_result": {
+        "reason": "no_observed_events_weibull_parameters_not_identifiable"
+      },
+      "actual_warnings": [],
+      "tolerance": "exact",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q057",
+      "category": "异常与越界",
+      "split": "blind_holdout",
+      "expected_status": "ok",
+      "actual_status": "ok",
+      "expected_answer": {
+        "beta": 2.73857315923337,
+        "theta_h": 225.85862331814337,
+        "warnings": [
+          "sample_size_is_small",
+          "uncertainty_is_large"
+        ]
+      },
+      "actual_result": {
+        "beta": 2.738573167407935,
+        "theta_h": 225.8586222586872,
+        "log_likelihood": -17.371762098076374,
+        "sample_size": 3,
+        "observed_failures": 3,
+        "right_censored": 0,
+        "method": "right-censored two-parameter Weibull maximum likelihood",
+        "optimizer_success": true,
+        "maximum_observed_time_h": 300.0
+      },
+      "actual_warnings": [
+        "sample_size_is_small",
+        "uncertainty_is_large"
+      ],
+      "tolerance": "rel=1e-6",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q058",
+      "category": "异常与越界",
+      "split": "blind_holdout",
+      "expected_status": "invalid",
+      "actual_status": "invalid",
+      "expected_answer": {
+        "reason": "failure_time_must_be_positive",
+        "invalid_value": 0
+      },
+      "actual_result": {
+        "reason": "failure_time_must_be_positive",
+        "field": "times_h[0]",
+        "invalid_value": 0
+      },
+      "actual_warnings": [],
+      "tolerance": "exact",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q059",
+      "category": "异常与越界",
+      "split": "blind_holdout",
+      "expected_status": "invalid",
+      "actual_status": "invalid",
+      "expected_answer": {
+        "reason": "event_must_be_0_or_1",
+        "invalid_value": 2
+      },
+      "actual_result": {
+        "reason": "event_must_be_0_or_1",
+        "field": "event[2]",
+        "invalid_value": 2
+      },
+      "actual_warnings": [],
+      "tolerance": "exact",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "case_id": "Q060",
+      "category": "异常与越界",
+      "split": "blind_holdout",
+      "expected_status": "unavailable",
+      "actual_status": "unavailable",
+      "expected_answer": {
+        "reason": "MTTF_not_estimable_without_observed_failures_or_prior"
+      },
+      "actual_result": {
+        "reason": "MTTF_not_estimable_without_observed_failures_or_prior"
+      },
+      "actual_warnings": [],
+      "tolerance": "exact",
+      "passed": true,
+      "failures": []
+    }
+  ]
+}

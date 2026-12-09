@@ -1,0 +1,8 @@
+﻿field_name,dtype,required,allowed_values,unit,description,example,failure_handling
+dataset_id,string,是,非空,无,数据集唯一标识,TOY_CENSORED_8,缺失则拒绝加载
+unit_id,string,是,非空且数据集内唯一,无,样本/设备/个体的唯一标识,UNIT-001,重复时要求去重或说明重复测量
+time,number,是,time>0,与 unit 字段一致,观测时间或寿命,120,负值、零失效时间或非数值进入数据质量异常
+event,integer,是,0 或 1,无,1=目标失效；0=右删失,1,其他编码拒绝；不得默认为 1
+unit,string,是,h/day/cycle 等标准化字符串,时间单位,time 的单位,h,缺失时要求补充；不得猜单位
+data_origin,string,是,course/synthetic/public,无,数据来源标签,synthetic,外部数据未核验时标记待核验
+notes,string,否,自由文本,无,删失原因、异常说明或来源页码,right_censored,不得写不可复现的口头说明
